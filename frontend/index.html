@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Diario Virtual Interactivo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="notebook-container">
+        <div class="notebook">
+            <div class="spine"></div>
+            
+            <div class="page">
+                <!-- VISTA DE LECTURA (Por defecto) -->
+                <div id="read-mode" class="page-content">
+                    <h1 id="view-title">Mi Diario Personal</h1>
+                    <div class="date-display" id="view-date">07/04/2026</div>
+                    <div class="text-display" id="view-text">Escribe algo...</div>
+                    <div id="view-media" class="media-display"></div>
+                </div>
+
+                <!-- VISTA DE EDICIÓN (Oculta por defecto) -->
+                <div id="edit-mode" class="page-content" style="display: none;">
+                    <h1>Editando Página</h1>
+                    
+                    <div class="input-group">
+                        <label for="page-date">Fecha:</label>
+                        <input type="date" id="page-date">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="page-text">Contenido:</label>
+                        <textarea id="page-text"></textarea>
+                    </div>
+
+                    <div id="media-controls">
+                        <div id="url-input-container" class="input-group">
+                            <label for="page-media">URL de imagen o video:</label>
+                            <input type="text" id="page-media" placeholder="https://ejemplo.com/imagen.jpg">
+                            <div class="or-separator">— O —</div>
+                        </div>
+
+                        <div class="input-group">
+                            <button id="upload-trigger" class="upload-btn">📁 Subir desde mi ordenador</button>
+                            <input type="file" id="file-input" style="display: none;" accept="image/*,video/*">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="navigation-controls">
+                    <button id="prev-btn" class="nav-btn">⬅️ Anterior</button>
+                    <span id="page-counter">Página 1 de 1</span>
+                    <button id="next-btn" class="nav-btn">Siguiente ➡️</button>
+                </div>
+
+                <div class="action-controls">
+                    <button id="edit-btn" class="action-btn">✍️ Editar Página</button>
+                    <button id="save-btn" class="action-btn" style="display: none;">💾 Guardar Cambios</button>
+                    <button id="add-btn" class="action-btn">✨ Nueva Página</button>
+                    <button id="remove-btn" class="delete-btn">🗑️ Eliminar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

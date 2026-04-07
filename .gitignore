@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Datos persistentes del diario (Estructura de Lista Doble)
+backend/diary_data.json
+
+# Archivos multimedia subidos por el usuario
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Entornos virtuales
+venv/
+env/
+.env
+
+# IDEs
+.vscode/
+.idea/
